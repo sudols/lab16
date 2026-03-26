@@ -1,0 +1,7 @@
+inv_id,cust_id,item,cost
+1,1,keyboard,1500
+2,1,laptop,50000
+3,2,mouse,500
+4,3,tv,15000
+5,4,wire,2000
+6,2,usb,200
